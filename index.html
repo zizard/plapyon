@@ -969,10 +969,22 @@ races with new gates in every race; the others keep the capture's gates. */
 
 const API = 'https://hakuraku.moe';
 const link = href => new URL(href, API).href;
+// Seasons: 1 = Spring, 2 = Summer, 3 = Fall, 4 = Winter
+// Weather: 1 = Sunny, 2 = Cloudy, 3 = Rainy, 4 = Snowy
+// Ground: 1 = Firm, 2 = Good, 3 = Soft, 4 = Heavy
 const MEETINGS = [
-  {id: 'cm19', label: 'CM19', courseId: 10808, season: 3, weather: 1, ground: 1},
-  {id: 'cm20', label: 'CM20', courseId: 10506, season: 4, weather: 2, ground: 2},
-  {id: 'cm21', label: 'CM21', courseId: 10701, season: 4, weather: 1, ground: 1, randomGates: true},
+  {id: 'cm19', label: 'CM19 - Scorpio Cup 2', courseId: 10808, season: 3, weather: 1, ground: 1},
+  {id: 'cm20', label: 'CM20 - Sagittarius Cup 2', courseId: 10506, season: 4, weather: 2, ground: 2},
+  {id: 'cm21', label: 'CM21 - Capricorn Cup 2', courseId: 10701, season: 4, weather: 1, ground: 1, randomGates: true},
+  {id: 'cm22', label: 'CM22 - Aquarius Cup 2', courseId: 10611, season: 4, weather: 4, ground: 3, randomGates: true},
+  {id: 'cm23', label: 'CM23 - Pisces Cup 2', courseId: 10504, season: 1, weather: 1, ground: 1, randomGates: true}, // 2000 m, Medium, Turf, Nakayama, Right, Firm, Spring, Sunny
+  {id: 'cm24', label: 'CM24 - Aries Cup 2', courseId: 10811, season: 1, weather: 1, ground: 1, randomGates: true}, // 3200 m, Long, Turf, Kyoto, Right, Firm, Spring, Sunny
+  {id: 'cm25', label: 'CM25 - MILE 1', courseId: 10602, season: 1, weather: 3, ground: 4, randomGates: true}, // 1600 m, Mile, Turf, Tokyo, Left, Heavy, Spring, Rain
+  {id: 'cm26', label: 'CM26 - DIRT 1', courseId: 11402, season: 2, weather: 1, ground: 1, randomGates: true}, // 1600 m, Mile, Dirt, Funabashi, Left, Firm, Summer, Sunny
+  {id: 'cm27', label: 'CM27 - CLASSIC 1', courseId: 11203, season: 3, weather: 3, ground: 3, randomGates: true}, // 2400 m, Medium, Turf, Longchamp, Right, Soft, Autumn, Rain
+  {id: 'cm28', label: 'CM28 - LONG 1', courseId: 10506, season: 4, weather: 4, ground: 3, randomGates: true}, // 2500 m, Long, Turf, Nakayama, Right, Soft, Winter, Snow
+  {id: 'cm29', label: 'CM29 - SPRINT 1', courseId: 10902, season: 4, weather: 2, ground: 2, randomGates: true}, // 1400 m, Short, Turf, Hanshin, Right, Good, Winter, Cloudy
+  {id: 'cm30', label: 'CM30 - MILE 2', courseId: 10903, season: 1, weather: 1, ground: 1, randomGates: true}, // 1600 m, Mile, Turf, Hanshin, Right, Firm, Spring, Sunny
 ];
 // A race, or the room a result was run in, on the meeting's course under its conditions.
 const sameMeeting = (r, m) => r.courseId === m.courseId && r.season === m.season
